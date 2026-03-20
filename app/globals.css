@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #0f172a;
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+  --color-text: #334155;
+  --color-muted: #cbd5e1;
+  --color-accent: #0ea5e9;
+  --radius: 0px;
+  --spacing-sm: 8px;
+  --spacing-md: 24px;
+  --spacing-lg: 64px;
+  --spacing-xl: 120px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+}
+
+* {
+  border-radius: 0;
+}
+
+.monolith-text {
+  font-family: var(--font-heading), "Monument Extended", sans-serif;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+@keyframes loading-line {
+  0% {
+    width: 0;
+    opacity: 0;
+  }
+  50% {
+    width: 9rem;
+    opacity: 1;
+  }
+  100% {
+    width: 18rem;
+    opacity: 0;
+  }
+}
+
+.animate-loading-line {
+  animation: loading-line 1.8s ease-out forwards;
+}

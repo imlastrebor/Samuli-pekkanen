@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-fixed": "#c9e6ff",
+              "on-primary": "#ffffff",
+              "primary": "#000000",
+              "surface-tint": "#565e74",
+              "on-secondary": "#ffffff",
+              "background": "#f7f9fb",
+              "primary-container": "#131b2e",
+              "on-surface-variant": "#45464d",
+              "on-error": "#ffffff",
+              "primary-fixed-dim": "#bec6e0",
+              "surface-dim": "#d8dadc",
+              "tertiary": "#000000",
+              "secondary": "#006591",
+              "surface-container": "#eceef0",
+              "on-primary-fixed": "#131b2e",
+              "on-secondary-container": "#004666",
+              "secondary-fixed-dim": "#89ceff",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#f2f4f6",
+              "on-secondary-fixed-variant": "#004c6e",
+              "surface-container-high": "#e6e8ea",
+              "on-tertiary-container": "#76859b",
+              "surface-bright": "#f7f9fb",
+              "inverse-primary": "#bec6e0",
+              "on-background": "#191c1e",
+              "on-tertiary-fixed": "#0d1c2f",
+              "surface": "#f7f9fb",
+              "on-tertiary-fixed-variant": "#3a485c",
+              "on-error-container": "#93000a",
+              "surface-variant": "#e0e3e5",
+              "outline-variant": "#c6c6cd",
+              "primary-fixed": "#dae2fd",
+              "error": "#ba1a1a",
+              "on-secondary-fixed": "#001e2f",
+              "outline": "#76777d",
+              "surface-container-highest": "#e0e3e5",
+              "on-surface": "#191c1e",
+              "on-primary-fixed-variant": "#3f465c",
+              "error-container": "#ffdad6",
+              "tertiary-container": "#0d1c2f",
+              "tertiary-fixed": "#d5e3fd",
+              "secondary-container": "#39b8fd",
+              "inverse-surface": "#2d3133",
+              "inverse-on-surface": "#eff1f3",
+              "tertiary-fixed-dim": "#b9c7e0",
+              "on-primary-container": "#7c839b",
+              "on-tertiary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"none": "0px", "DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .monolith-text {
+            font-family: 'Space Grotesk';
+            text-transform: uppercase;
+            font-weight: 900;
+            letter-spacing: -0.05em;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full border-b border-slate-900 z-50 bg-white/80 backdrop-blur-xl flex justify-between items-center px-8 py-6">
+<div class="text-2xl font-black tracking-tighter text-slate-900">ALPINE_MINIMALIST</div>
+<div class="hidden md:flex gap-12 items-center">
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm font-bold text-slate-900 border-b-2 border-slate-900 pb-1" href="#">Expeditions</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm font-bold text-slate-500 hover:text-slate-900 transition-all duration-0" href="#">Portfolio</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm font-bold text-slate-500 hover:text-slate-900 transition-all duration-0" href="#">Journal</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm font-bold text-slate-500 hover:text-slate-900 transition-all duration-0" href="#">Booking</a>
+</div>
+<button class="bg-primary text-white px-8 py-3 font-['Space_Grotesk'] uppercase tracking-widest text-sm font-bold hover:bg-white hover:text-primary border border-primary transition-all duration-0 active:scale-95">
+            Reserve Guide
+        </button>
+</nav>
+<!-- Hero Section -->
+<header class="relative w-full h-[614px] mt-24 bg-primary overflow-hidden">
+<img alt="Majestic snow-capped mountain range" class="w-full h-full object-cover opacity-90" data-alt="Majestic high altitude snow-capped mountain range" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1xtwR-E9ahfqfHba_0S2ngpzvlFyT7BhLZTdZeNRYjOSTyFMVb4wufVhpmr8WPLNuXSIQ6gG_q1aiG533QZ4XwUub_kc7JFZ3RK1205DTqK6387Dgfypdi6DSbIrMXQ0RMYf3R0qs4rwDhFp9ZpSMZ8bTcjBRuDJSi67ZkAWe87cgXfi6s--frjRJN-sPikCllJRkDfmdHP0tSRN1Fg6fEkIwzl_T8o2ysuI54TMoj5ETVWmuLZN_mUbxvg8wQSgL6zJ85nTz18U"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8 md:p-16">
+<h1 class="monolith-text text-[8vw] leading-none text-white max-w-4xl">
+                Eiger North Face<br/>Direct
+            </h1>
+</div>
+</header>
+<!-- Stats Bar -->
+<div class="w-full border-b border-slate-900 bg-surface-container-lowest grid grid-cols-2 md:grid-cols-4 divide-x divide-slate-900">
+<div class="p-6 md:p-10 flex flex-col gap-2">
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Peak Elevation</span>
+<span class="monolith-text text-3xl text-slate-900">3,967 M</span>
+</div>
+<div class="p-6 md:p-10 flex flex-col gap-2">
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Technical Grade</span>
+<span class="monolith-text text-3xl text-slate-900">Grade VI</span>
+</div>
+<div class="p-6 md:p-10 flex flex-col gap-2">
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Duration</span>
+<span class="monolith-text text-3xl text-slate-900">04 Days</span>
+</div>
+<div class="p-6 md:p-10 flex flex-col gap-2">
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Group Size</span>
+<span class="monolith-text text-3xl text-slate-900">02 Max</span>
+</div>
+</div>
+<!-- Main Content Layout -->
+<main class="max-w-screen-2xl mx-auto px-8 py-20 flex flex-col md:flex-row gap-16">
+<!-- Left Content (70%) -->
+<div class="w-full md:w-[70%]">
+<section class="mb-20">
+<h2 class="monolith-text text-5xl mb-10 text-slate-900">The Objective</h2>
+<p class="text-xl text-on-surface leading-[1.8] max-w-3xl mb-8">
+                    The North Face of the Eiger stands as a monumental pillar of mountaineering history. Known as the 'Mordwand' (Murder Wall), it demands peak physical conditioning and psychological fortitude. Our direct ascent route follows the 1938 original line, optimized for contemporary alpine safety protocols while maintaining the raw intensity of the wall.
+                </p>
+<div class="grid grid-cols-2 gap-4">
+<img class="w-full h-96 object-cover border border-slate-900" data-alt="Sharp vertical mountain ridge with snow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArQpDxAP6sERXBUDK3erC97gBfwPyMkWPv2d9dbzYgNsiNVdcIQURPFgj1ef1-rNdYPmgVLP2WHFObRqLKnq3JFh1d0LQp20uhjiYDmadS6qsn4W-gc1D8NSMyHRdsej_rTbb76jKTaIVFGLWKrBc5exPcYOFc1aC1jbpD604QdGkbkWiI70f6g4pFLuAP6H-dMpVYHQkeDAPP7tdTUyXKk4LXbXab0g5R4WRYl-mpxCN1RvEaWkoFvHeT8kqWaGcHQinf8zTk6iM"/>
+<img class="w-full h-96 object-cover border border-slate-900" data-alt="Technical climbing gear on grey granite" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1vLV3CSpBEQK-Ok9_RzWBJ18JhIsSSmcz97GrJ_L-IZsy1rksbV_KttFHjLsGfbQg61YEuVZZSAQ6zOtmhCRcrDTF9Zq8_8ZFSaYZJdtAyYH9S_BmJESnh2kbGPE9l5mF4tTRi5gDrT84CHTEuu0tJiIM0kVehYGdmvnXji8mdmHjhaE0eYmRRxngg0kWQTpmxHN01LK5bRLhqdJKbCpFgvrDuKHt-Vj9MU5s-GYH1SI6fS3goqXfvjtG67J-GS59BVsY9G96eRY"/>
+</div>
+</section>
+<!-- Day-by-Day Timeline -->
+<section>
+<h2 class="monolith-text text-5xl mb-16 text-slate-900">Itinerary</h2>
+<div class="relative space-y-24">
+<!-- Vertical Line -->
+<div class="absolute left-[7px] top-4 bottom-0 w-[2px] bg-slate-900"></div>
+<!-- Day 1 -->
+<div class="relative pl-12">
+<div class="absolute left-0 top-1 w-4 h-4 bg-slate-900"></div>
+<div class="flex flex-col gap-4">
+<span class="monolith-text text-slate-400 text-sm tracking-widest">Day 01</span>
+<h3 class="monolith-text text-3xl text-slate-900">Approach to Stollenloch</h3>
+<p class="text-slate-600 leading-relaxed max-w-2xl">
+                                Early morning departure from Grindelwald. Technical gear check at Kleine Scheidegg before traversing the glacier towards the base of the wall. Final bivouac preparation at 2,800m.
+                            </p>
+<div class="flex gap-4 mt-4">
+<span class="px-4 py-1 border border-slate-900 text-[10px] font-bold uppercase tracking-widest">Glacier Traverse</span>
+<span class="px-4 py-1 border border-slate-900 text-[10px] font-bold uppercase tracking-widest">800M Vertical Gain</span>
+</div>
+</div>
+</div>
+<!-- Day 2 -->
+<div class="relative pl-12">
+<div class="absolute left-0 top-1 w-4 h-4 bg-slate-900"></div>
+<div class="flex flex-col gap-4">
+<span class="monolith-text text-slate-400 text-sm tracking-widest">Day 02</span>
+<h3 class="monolith-text text-3xl text-slate-900">The Hinterstoisser Traverse</h3>
+<p class="text-slate-600 leading-relaxed max-w-2xl">
+                                Entering the main wall. Negotiating the iconic Hinterstoisser Traverse and the First Ice Field. High-angle ice climbing (70°) and mixed terrain management. 
+                            </p>
+</div>
+</div>
+<!-- Day 3 -->
+<div class="relative pl-12">
+<div class="absolute left-0 top-1 w-4 h-4 bg-slate-900"></div>
+<div class="flex flex-col gap-4">
+<span class="monolith-text text-slate-400 text-sm tracking-widest">Day 03</span>
+<h3 class="monolith-text text-3xl text-slate-900">The White Spider</h3>
+<p class="text-slate-600 leading-relaxed max-w-2xl">
+                                Traversing the upper ice fields towards the summit ridge. Exposure is absolute. Navigation of the Quartz Crack and the Exit Cracks.
+                            </p>
+</div>
+</div>
+<!-- Day 4 -->
+<div class="relative pl-12">
+<div class="absolute left-0 top-1 w-4 h-4 bg-slate-900"></div>
+<div class="flex flex-col gap-4">
+<span class="monolith-text text-slate-400 text-sm tracking-widest">Day 04</span>
+<h3 class="monolith-text text-3xl text-slate-900">Summit &amp; Descent</h3>
+<p class="text-slate-600 leading-relaxed max-w-2xl">
+                                Summit push at dawn. Unobstructed views of the Swiss Alps. Controlled descent via the West Ridge back to Eigergletscher station.
+                            </p>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Sticky Column (30%) -->
+<aside class="w-full md:w-[30%]">
+<div class="sticky top-32 border border-slate-900 p-8 bg-surface-container-lowest">
+<div class="flex flex-col gap-8">
+<div>
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-500 mb-2 block">Fixed Departure</span>
+<h4 class="monolith-text text-4xl text-slate-900">CHF 4,200</h4>
+<span class="text-sm text-slate-400">All inclusive professional guiding</span>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between items-center py-4 border-b border-slate-100">
+<span class="text-sm font-bold uppercase tracking-tighter">Availability</span>
+<span class="text-sm text-secondary font-bold">02 Slots Left</span>
+</div>
+<div class="flex justify-between items-center py-4 border-b border-slate-100">
+<span class="text-sm font-bold uppercase tracking-tighter">Season</span>
+<span class="text-sm text-slate-900">Jul — Sep 2024</span>
+</div>
+<div class="flex justify-between items-center py-4 border-b border-slate-100">
+<span class="text-sm font-bold uppercase tracking-tighter">Gear Required</span>
+<span class="text-sm text-slate-900">Full Alpine Kit</span>
+</div>
+</div>
+<div class="flex flex-col gap-4 pt-4">
+<button class="bg-primary text-white w-full py-5 monolith-text text-lg hover:bg-white hover:text-primary border border-primary transition-all duration-0">
+                            Book Expedition
+                        </button>
+<button class="bg-transparent text-primary w-full py-5 monolith-text text-lg border border-primary hover:bg-primary hover:text-white transition-all duration-0">
+                            Download PDF
+                        </button>
+</div>
+<div class="mt-4 flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-400" style="font-variation-settings: 'FILL' 1;">security</span>
+<p class="text-[11px] text-slate-400 leading-tight uppercase font-bold tracking-widest">
+                            IFMGA Certified Mountain Guides Only.
+                        </p>
+</div>
+</div>
+</div>
+</aside>
+</main>
+<!-- Footer -->
+<footer class="border-t-2 border-slate-900 bg-slate-50 mt-40">
+<div class="flex flex-col w-full px-8 py-20 max-w-screen-2xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-12">
+<div class="flex flex-col gap-8">
+<h2 class="font-['Space_Grotesk'] font-black uppercase tracking-tighter text-[10vw] leading-none text-slate-900">
+                        ALPINE<br/>MONOLITH
+                    </h2>
+<div class="flex gap-8">
+<a class="text-slate-600 hover:text-slate-900 hover:tracking-widest transition-all duration-300 font-['Space_Grotesk'] uppercase text-xs font-bold" href="#">Safety Protocols</a>
+<a class="text-slate-600 hover:text-slate-900 hover:tracking-widest transition-all duration-300 font-['Space_Grotesk'] uppercase text-xs font-bold" href="#">Equipment List</a>
+<a class="text-slate-600 hover:text-slate-900 hover:tracking-widest transition-all duration-300 font-['Space_Grotesk'] uppercase text-xs font-bold" href="#">Terms of Service</a>
+<a class="text-slate-600 hover:text-slate-900 hover:tracking-widest transition-all duration-300 font-['Space_Grotesk'] uppercase text-xs font-bold" href="#">Privacy</a>
+</div>
+</div>
+<div class="text-slate-900 font-black text-right hidden md:block">
+<span class="material-symbols-outlined text-6xl">landscape</span>
+</div>
+</div>
+<div class="mt-20 flex justify-between items-center border-t border-slate-200 pt-8">
+<p class="text-[10px] font-bold text-slate-400 tracking-[0.2em] uppercase">©2024 ALPINE MONOLITH. ALL RIGHTS RESERVED.</p>
+<div class="flex gap-4">
+<div class="w-10 h-10 border border-slate-900 flex items-center justify-center hover:bg-slate-900 hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined text-lg">public</span>
+</div>
+<div class="w-10 h-10 border border-slate-900 flex items-center justify-center hover:bg-slate-900 hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined text-lg">mail</span>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
