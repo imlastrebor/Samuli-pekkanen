@@ -111,15 +111,13 @@ export default function HomePage() {
                 </p>
               ))}
             </div>
-            <div className="mt-8 w-fit border border-primary bg-background p-3">
-              <Image
-                src="/materials/samuli-photo.png"
-                alt="Samuli Pekkanen in mountain environment"
-                width={220}
-                height={220}
-                className="h-52 w-52 object-cover"
-              />
-            </div>
+            <Image
+              src="/materials/samuli-photo.png"
+              alt="Samuli Pekkanen in mountain environment"
+              width={220}
+              height={220}
+              className="mt-8 h-52 w-52 object-cover"
+            />
           </section>
 
           <ServicesSection />
