@@ -162,48 +162,20 @@ export default function HomePage() {
 
       <footer className="mt-20 border-t-2 border-primary bg-background">
         <div className="mx-auto max-w-[1600px] px-5 py-14 md:px-8 md:py-20">
-          <div className="flex flex-col gap-10 md:flex-row md:items-end md:justify-between">
+          <div className="flex flex-col gap-10">
             <div>
               <h2 className="monolith-text text-5xl leading-[0.88] text-primary sm:text-6xl md:text-7xl">
                 SAMULI
                 <br />
                 PEKKANEN
               </h2>
-              <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
-                <a href="#expertise" className="font-heading text-[10px] font-bold uppercase tracking-[0.2em] text-text/60 hover:text-primary">
-                  Safety Protocols
-                </a>
-                <a href="#services" className="font-heading text-[10px] font-bold uppercase tracking-[0.2em] text-text/60 hover:text-primary">
-                  Services
-                </a>
-                <a href="#inquiry" className="font-heading text-[10px] font-bold uppercase tracking-[0.2em] text-text/60 hover:text-primary">
-                  Contact
-                </a>
-              </div>
-            </div>
-            <div className="hidden border border-primary p-3 md:block">
-              <span className="monolith-text text-xl text-primary">▲▲</span>
             </div>
           </div>
 
-          <div className="mt-12 flex flex-col gap-4 border-t border-primary/20 pt-6 md:flex-row md:items-center md:justify-between">
+          <div className="mt-12 border-t border-primary/20 pt-6">
             <p className="font-body text-[10px] font-bold uppercase tracking-[0.2em] text-text/50">
               © 2026 SAMULI PEKKANEN. ALL RIGHTS RESERVED.
             </p>
-            <div className="flex gap-2">
-              <a
-                href="https://wa.me/358401234567"
-                className="inline-flex h-9 w-9 items-center justify-center border border-primary font-heading text-[10px] font-bold uppercase text-primary hover:bg-primary hover:text-surface"
-              >
-                WA
-              </a>
-              <a
-                href="mailto:samuli@example.com"
-                className="inline-flex h-9 w-9 items-center justify-center border border-primary font-heading text-[10px] font-bold uppercase text-primary hover:bg-primary hover:text-surface"
-              >
-                @
-              </a>
-            </div>
           </div>
         </div>
       </footer>
