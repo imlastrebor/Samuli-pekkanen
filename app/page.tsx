@@ -73,21 +73,19 @@ export default function HomePage() {
       </nav>
 
       <header id="home" className="relative mt-[74px] h-[70vh] min-h-[420px] overflow-hidden border-b border-primary bg-primary">
-        <Image
-          src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=80"
-          alt="Snowy mountain skyline"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover opacity-90 grayscale"
+        <div
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: "url('/materials/Background.png')" }}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/35 to-transparent" />
-        <div className="absolute inset-x-0 bottom-0 p-6 md:p-12">
-          <h1 className="monolith-text max-w-3xl text-5xl leading-[0.88] text-surface sm:text-6xl md:text-7xl lg:text-8xl">
-            SAMULI PEKKANEN
-            <br />
-            UIAMG GUIDE
-          </h1>
+        <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-black/20 to-transparent" />
+        <div className="absolute inset-0 flex items-center justify-center px-6">
+          <Image
+            src="/materials/sp-logo.svg"
+            alt="SP logo"
+            width={900}
+            height={420}
+            className="h-auto w-[88%] max-w-[920px]"
+          />
         </div>
       </header>
 
